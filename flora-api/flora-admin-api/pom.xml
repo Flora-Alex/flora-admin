@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.flora</groupId>
+        <artifactId>flora-api</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>flora-admin-api</artifactId>
+    <packaging>jar</packaging>
+    <name>Flora Admin API</name>
+    <description>后台管理接口层 - Admin控制器</description>
+
+    <dependencies>
+        <!-- 认证模块 -->
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-auth</artifactId>
+        </dependency>
+        <!-- 业务模块 -->
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-system</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-crypto</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-file</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-gen</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-biz</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-message</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-pay</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-sms</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-job</artifactId>
+        </dependency>
+
+        <!-- WebSocket基础设施 -->
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-websocket</artifactId>
+        </dependency>
+
+        <!-- Lombok -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+        </dependency>
+    </dependencies>
+</project>

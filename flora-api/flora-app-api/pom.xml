@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.flora</groupId>
+        <artifactId>flora-api</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>flora-app-api</artifactId>
+    <packaging>jar</packaging>
+    <name>Flora App API</name>
+    <description>App接口层 - 小程序/App控制器</description>
+
+    <dependencies>
+        <!-- 认证模块 -->
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-auth</artifactId>
+        </dependency>
+        <!-- 短信 -->
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-sms</artifactId>
+        </dependency>
+        <!-- 文件模块 -->
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-file</artifactId>
+        </dependency>
+        <!-- 业务模块 -->
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-system</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.flora</groupId>
+            <artifactId>flora-wechat</artifactId>
+        </dependency>
+
+        <!-- Lombok -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+        </dependency>
+    </dependencies>
+</project>
