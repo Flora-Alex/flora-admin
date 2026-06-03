@@ -221,7 +221,7 @@ flora-admin
 
 1. **克隆项目**
 ```bash
-git clone https://gitee.com/flora/flora-admin.git
+git clone https://github.com/flora/flora-admin.git
 cd flora-admin
 ```
 
